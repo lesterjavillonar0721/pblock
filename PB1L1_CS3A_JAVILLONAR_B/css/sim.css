@@ -1,0 +1,204 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    Background: rgb(42, 41, 41);
+    color: white;
+}
+
+
+/*  Main Container */
+
+.container {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 20px 30px;
+}
+
+
+/*Subtitle*/
+
+.subtitle {
+    color: pink;
+    margin-top: 10px;
+}
+
+
+/* Control Section*/
+
+.controls {
+    display: flex;
+    gap: 15px;
+    margin: 20px;
+    flex-wrap: wrap;
+}
+
+
+/*  Input Field*/
+
+input {
+    flex: 1;
+    min-width: 50%;
+    padding: 12px;
+    border: 1px solid pink;
+    border-radius: 15px;
+    background: rgb(42, 41, 41);
+    color: white;
+}
+
+
+/*Buttons */
+
+button {
+    padding: 12px;
+    border: 0;
+    border-radius: 15px;
+    background: rgb(107, 12, 175);
+    color: white;
+    font-weight: bolder;
+    cursor: pointer;
+}
+
+
+/* Button Hover Effect */
+
+button:hover {
+    background: rgba(38, 101, 164, 0.782);
+}
+
+
+/* Blockchain Chain */
+
+.chain {
+    display: grid;
+    gap: 15px;
+}
+
+
+/* Blockchain Status*/
+
+.status {
+    padding: 15px;
+    border-radius: 15px;
+    font-weight: bolder;
+}
+
+
+/*Block Design*/
+
+.block {
+    background: rgba(25, 45, 118, 0.662);
+    border: 1px solid #022a61;
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 10px 24px rgb(38, 23, 48);
+}
+
+
+/* Invalid Block */
+
+.block.invalid {
+    border-color: #57e13f;
+}
+
+
+/* Valid Block */
+
+.block.valid {
+    border-color: #2b3cd9;
+}
+
+
+/*Block Header */
+
+.block-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+
+/* Status Badge*/
+
+.badge {
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* Valid Badge */
+
+.badge.valid {
+    background: rgba(147, 145, 144, 0.662);
+    color: #53719b;
+}
+
+
+/* Invalid Badge */
+
+.badge.invalid {
+    background: rgba(222, 7, 164, 0.662);
+    color: #2b3cd9;
+}
+
+
+/* Block Fields*/
+
+.field {
+    margin: 8px 0;
+    word-break: break-word;
+}
+
+
+/* Field Labels */
+
+.label {
+    color: #94a3b8;
+    font-size: 13px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+
+/* Field Values */
+
+.value {
+    background: #0b1220;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #1f2937;
+}
+
+
+/*  Status Container*/
+
+.status-wrap {
+    margin-top: 30px;
+}
+
+
+/* Status Message */
+
+.status {
+    padding: 14px 16px;
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+
+/* Valid Chain Status */
+
+.status.valid {
+    background: rgba(34, 197, 94, .15);
+    color: #86efac;
+}
+
+
+/* Invalid Chain Status */
+
+.status.invalid {
+    background: rgba(239, 68, 68, .15);
+    color: #00ffcc;
+}
